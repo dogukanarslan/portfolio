@@ -32,7 +32,6 @@ Open http://localhost:3000.
 
 - `app/page.tsx` — home page (hero, socials, experience, education, projects)
 - `app/data.json` — portfolio data (name, role, about, socials, experience, education, projects)
-- `app/Navbar.tsx` — navigation links (not currently used)
 - `app/components/` — `Experience`, `Education`, `Projects`, `Card`
 - `app/globals.css`, `app/design-tokens.css` — styling
 
