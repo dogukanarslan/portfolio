@@ -1,13 +1,10 @@
 import Link from "next/link";
 
 import { Card } from "./Card";
+import type { ProjectItem } from "../types";
 
 interface Props {
-  projects: {
-    name: string;
-    url: string;
-    description: string;
-  }[];
+  projects: ProjectItem[];
 }
 
 export const Projects = (props: Props) => {

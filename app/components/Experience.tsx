@@ -1,12 +1,8 @@
 import { Card } from "./Card";
+import type { ExperienceItem } from "../types";
 
 interface Props {
-  experience: {
-    name: string;
-    startDate: string;
-    endDate: string;
-    position: string;
-  }[];
+  experience: ExperienceItem[];
 }
 
 export const Experience = (props: Props) => {

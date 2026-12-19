@@ -1,11 +1,8 @@
 import { Card } from "./Card";
+import type { EducationItem } from "../types";
 
 interface Props {
-  education: {
-    name: string;
-    graduation: string;
-    programme: string;
-  }[];
+  education: EducationItem[];
 }
 
 export const Education = (props: Props) => {
