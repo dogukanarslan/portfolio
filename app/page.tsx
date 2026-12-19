@@ -1,13 +1,10 @@
-import { promises as fs } from "fs";
 import { GitHub, Linkedin } from "react-feather";
+import data from "./data.json";
 import { Experience } from "./components/Experience";
 import { Education } from "./components/Education";
 import { Projects } from "./components/Projects";
 
-export default async function Home() {
-  const file = await fs.readFile(process.cwd() + "/app/data.json", "utf-8");
-  const data = JSON.parse(file);
-
+export default function Home() {
   return (
     <>
       <div>
