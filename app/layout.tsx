@@ -16,8 +16,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${gelasio.variable}`}>
-      <body className="bg-background text-foreground">
-        <div className="mx-auto flex min-h-screen w-full max-w-2xl flex-col px-5 py-16">
+      <body>
+        <div className="container">
           <main>{children}</main>
         </div>
       </body>

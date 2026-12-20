@@ -11,10 +11,10 @@ export const Experience = (props: Props) => {
   return (
     <Card title="Experience">
       {experience.map((value) => (
-        <div key={value.name} className="space-y-2">
-          <p className="font-bold">{value.position}</p>
-          <h3 className="text-foreground/80">{value.name}</h3>
-          <p className="text-sm text-foreground/70">
+        <div key={value.name} className="item">
+          <p className="item-title">{value.position}</p>
+          <h3 className="item-name">{value.name}</h3>
+          <p className="item-date">
             {value.startDate} - {value.endDate}
           </p>
         </div>

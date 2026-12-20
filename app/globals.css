@@ -1,18 +1,137 @@
 @import "./design-tokens.css";
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
 @layer base {
-  :root {
-    --tw-font-serif: var(--font-family-body);
-    --tw-text-opacity: 1;
-  }
-
   body {
     color: var(--color-foreground);
     background-color: var(--color-background);
     font-family: var(--font-family-body);
   }
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  svg {
+    display: block;
+    vertical-align: middle;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+}
+
+/* Layout */
+
+.container {
+  margin-left: auto;
+  margin-right: auto;
+  min-height: 100vh;
+  width: 100%;
+  max-width: 42rem;
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-16) var(--space-5);
+}
+
+/* Page */
+
+.page-title {
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.page-subtitle {
+  margin-top: var(--space-2);
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+
+.lead {
+  margin-top: var(--space-4);
+  max-width: 36rem;
+  line-height: 1.75rem;
+}
+
+/* Social links */
+
+.socials {
+  margin-block: var(--space-6);
+  display: flex;
+  gap: var(--space-4);
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  column-gap: var(--space-2);
+  opacity: 0.7;
+}
+
+.social-link:hover {
+  opacity: 1;
+}
+
+/* Cards */
+
+.card {
+  border-left: 2px solid var(--color-border);
+  padding-left: var(--space-5);
+}
+
+.card-title {
+  margin-bottom: var(--space-5);
+  font-weight: 700;
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  text-transform: uppercase;
+}
+
+.card-body > * + * {
+  margin-top: var(--space-4);
+}
+
+/* List items */
+
+.item > * + * {
+  margin-top: var(--space-2);
+}
+
+.item-title {
+  font-weight: 700;
+}
+
+.item-name {
+  color: color-mix(in srgb, var(--color-foreground) 80%, transparent);
+}
+
+.item-description {
+  color: color-mix(in srgb, var(--color-foreground) 80%, transparent);
+}
+
+.item-date {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: color-mix(in srgb, var(--color-foreground) 70%, transparent);
+}
+
+/* Section spacing */
+
+.stack-6 > * + * {
+  margin-top: var(--space-6);
 }

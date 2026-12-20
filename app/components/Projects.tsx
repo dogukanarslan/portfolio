@@ -13,13 +13,13 @@ export const Projects = (props: Props) => {
   return (
     <Card title="Projects">
       {projects.map((value) => (
-        <div key={value.name} className="space-y-2">
-          <h3 className="font-bold">
+        <div key={value.name} className="item">
+          <h3 className="item-title">
             <Link href={value.url} target="_blank">
               {value.name}
             </Link>
           </h3>
-          <p className="text-foreground/80">{value.description}</p>
+          <p className="item-description">{value.description}</p>
         </div>
       ))}
     </Card>
