@@ -1,6 +1,6 @@
 {
   "name": "Doğukan Arslan",
-  "role": "Frontend Engineer",
+  "role": "Software Engineer",
   "about": "Highly motivated, self-taught developer with a great passion for frontend development. Looking to develop responsive and user-friendly web applications along with clean code.",
   "socials": {
     "github_url": "https://github.com/dogukanarslan",
@@ -8,9 +8,15 @@
   },
   "experience": [
     {
+      "name": "Xelix",
+      "startDate": "August 2026",
+      "endDate": "Present",
+      "position": "Frontend Developer"
+    },
+    {
       "name": "Lifemote Networks",
       "startDate": "November 2021",
-      "endDate": "Present",
+      "endDate": "August 2026",
       "position": "Frontend Engineer"
     },
     {
