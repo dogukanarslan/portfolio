@@ -12,8 +12,8 @@ export const Experience = (props: Props) => {
     <Card title="Experience">
       {experience.map((value) => (
         <div key={value.name} className="item">
-          <p className="item-title">{value.position}</p>
           <h3 className="item-name">{value.name}</h3>
+          <p className="item-title">{value.position}</p>
           <p className="item-date">
             {value.startDate} - {value.endDate}
           </p>

@@ -14,7 +14,7 @@ export const Projects = (props: Props) => {
     <Card title="Projects">
       {projects.map((value) => (
         <div key={value.name} className="item">
-          <h3 className="item-title">
+          <h3 className="item-name">
             <Link href={value.url} target="_blank">
               {value.name}
             </Link>

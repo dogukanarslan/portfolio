@@ -1,21 +1,18 @@
 :root {
-  --color-neutral-0: #ffffff;
-  --color-neutral-50: #f6f5ed;
-  --color-neutral-700: #484848;
+  --font-family-body: -apple-system, BlinkMacSystemFont, Aptos, Roboto,
+    "Segoe UI", Helvetica, Arial, sans-serif;
 
-  --font-family-body: var(--font-gelasio);
+  --space-small: 0.5rem;
+  --space-medium: 1rem;
+  --space-neutral: 1.5rem;
+  --space-large: 2rem;
+  --space-x-large: 3rem;
+  --space-xx-large: 4.5rem;
 
-  --space-2: 0.5rem;
-  --space-4: 1rem;
-  --space-5: 1.25rem;
-  --space-6: 1.5rem;
-  --space-16: 4rem;
-
-  --color-background: var(--color-neutral-50);
-  --color-foreground: var(--color-neutral-700);
-  --color-border: color-mix(
-    in srgb,
-    var(--color-neutral-700) 18%,
-    var(--color-neutral-0)
-  );
+  --color-background: #fbfaf9;
+  --color-foreground: #231c33;
+  --color-accent: #0074e4;
+  --color-text-subtle: color-mix(in srgb, var(--color-foreground) 66%, transparent);
+  --color-border: color-mix(in srgb, var(--color-foreground) 15%, transparent);
+  --color-surface: color-mix(in srgb, var(--color-foreground) 5%, transparent);
 }

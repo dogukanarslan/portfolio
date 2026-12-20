@@ -12,8 +12,8 @@ export const Education = (props: Props) => {
     <Card title="Education">
       {education.map((value) => (
         <div key={value.name} className="item">
-          <p className="item-title">{value.programme}</p>
           <h3 className="item-name">{value.name}</h3>
+          <p className="item-title">{value.programme}</p>
           <p className="item-date">{value.graduation}</p>
         </div>
       ))}

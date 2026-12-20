@@ -7,7 +7,7 @@ import { Projects } from "./components/Projects";
 export default function Home() {
   return (
     <>
-      <div>
+      <div className="hero">
         <h1 className="page-title">{data.name}</h1>
         <h2 className="page-subtitle">{data.role}</h2>
         <p className="lead">
@@ -21,6 +21,7 @@ export default function Home() {
             href={data.socials.github_url}
             target="_blank"
             className="social-link"
+            aria-label="GitHub"
           >
             <GitHub />
           </a>
@@ -30,6 +31,7 @@ export default function Home() {
             href={data.socials.linkedin_url}
             target="_blank"
             className="social-link"
+            aria-label="LinkedIn"
           >
             <Linkedin />
           </a>
