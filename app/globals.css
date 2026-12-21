@@ -1,6 +1,12 @@
 @import "./design-tokens.css";
 
 @layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
   body {
     color: var(--color-foreground);
     background-color: var(--color-background);
