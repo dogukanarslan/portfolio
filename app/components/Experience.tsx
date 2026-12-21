@@ -15,7 +15,7 @@ export const Experience = (props: Props) => {
           <h3 className="item-name">{value.name}</h3>
           <p className="item-title">{value.position}</p>
           <p className="item-date">
-            {value.startDate} - {value.endDate}
+            {value.startDate} - {value.endDate ?? "Present"}
           </p>
         </div>
       ))}

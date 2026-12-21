@@ -1,7 +1,7 @@
 export interface ExperienceItem {
   name: string;
   startDate: string;
-  endDate: string;
+  endDate?: string;
   position: string;
 }
 
