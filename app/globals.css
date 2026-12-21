@@ -170,3 +170,20 @@
 .stack-6 > * + * {
   margin-top: var(--space-neutral);
 }
+
+.page-title {
+  animation-name: slowly-appear;
+  animation-duration: 1s;
+  animation-timing-function: ease-out;
+  animation-delay: 0s;
+  animation-fill-mode: both;
+}
+
+@keyframes slowly-appear {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
