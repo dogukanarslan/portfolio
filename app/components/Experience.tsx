@@ -17,6 +17,7 @@ export const Experience = (props: Props) => {
           <p className="item-date">
             {value.startDate} - {value.endDate ?? "Present"}
           </p>
+          <p className="item-location">{value.location}</p>
         </div>
       ))}
     </Card>

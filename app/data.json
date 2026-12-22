@@ -10,19 +10,22 @@
     {
       "name": "Xelix",
       "startDate": "August 2026",
-      "position": "Frontend Developer"
+      "position": "Frontend Developer",
+      "location": "London, United Kingdom"
     },
     {
       "name": "Lifemote Networks",
       "startDate": "November 2021",
       "endDate": "August 2026",
-      "position": "Frontend Engineer"
+      "position": "Frontend Engineer",
+      "location": "Istanbul, Turkey"
     },
     {
       "name": "KolayBi'",
       "startDate": "January 2020",
       "endDate": "November 2021",
-      "position": "Frontend Developer"
+      "position": "Frontend Developer",
+      "location": "Istanbul, Turkey"
     }
   ],
   "education": [

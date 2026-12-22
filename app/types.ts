@@ -3,6 +3,7 @@ export interface ExperienceItem {
   startDate: string;
   endDate?: string;
   position: string;
+  location: string;
 }
 
 export interface EducationItem {
